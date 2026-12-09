@@ -2878,5 +2878,32 @@
   "closed_ts": 1796829406.91128,
   "r": -0.9,
   "reason": "stop"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "short",
+  "entry": 50611.0,
+  "opened_ts": 1796356800,
+  "closed_ts": 1796832780.33043,
+  "r": 0.24,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 60998.0,
+  "opened_ts": 1796126400,
+  "closed_ts": 1796832780.332118,
+  "r": 5.13,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "short",
+  "entry": 50611.0,
+  "opened_ts": 1796356800,
+  "closed_ts": 1796832780.333678,
+  "r": 0.2,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
  }
 ]

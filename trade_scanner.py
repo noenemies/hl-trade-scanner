@@ -30,7 +30,17 @@ UA = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit
 CTX = ssl._create_unverified_context()
 
 
+# Bar length in seconds for each Hyperliquid interval string.
+HL_BAR_SEC = {'1m': 60, '5m': 300, '15m': 900, '30m': 1800,
+              '1h': 3600, '2h': 7200, '4h': 14400, '8h': 28800,
+              '12h': 43200, '1d': 86400, '1w': 604800}
+
+
 def fetch_bars(symbol, days=150, interval='1h', bar_sec=3600):
+    # Same trap as in fetch_hl_bars: a bar_sec shorter than the interval lets a
+    # still-forming bar through as if it were closed.
+    if HL_BAR_SEC.get(interval) not in (None, bar_sec):
+        raise ValueError(f'bar_sec={bar_sec} does not match interval {interval!r}')
     p2 = int(dt.datetime.now().timestamp())
     p1 = p2 - days * 86400
     url = (f'https://query1.finance.yahoo.com/v8/finance/chart/'
@@ -54,8 +64,19 @@ def fetch_1h(symbol, days=150):
     return fetch_bars(symbol, days, '1h', 3600)
 
 
-def fetch_hl_bars(coin, interval='1h', days=150, bar_sec=3600):
-    """Свечи с Hyperliquid (HYPE, спот-металлы xyz:*), только закрытые."""
+def fetch_hl_bars(coin, interval='1h', days=150, bar_sec=None):
+    """Свечи с Hyperliquid (HYPE, спот-металлы xyz:*), только закрытые.
+
+    bar_sec is derived from `interval` when omitted. Passing a bar_sec that
+    does not match the interval makes the closed-bar filter accept a bar that
+    is still forming (the GOLD-D intrabar bug: '4h' bars with bar_sec=3600).
+    """
+    if bar_sec is None:
+        bar_sec = HL_BAR_SEC.get(interval)
+        if bar_sec is None:
+            raise ValueError(f'unknown interval {interval!r}, pass bar_sec explicitly')
+    elif HL_BAR_SEC.get(interval) not in (None, bar_sec):
+        raise ValueError(f'bar_sec={bar_sec} does not match interval {interval!r}')
     now_ms = int(dt.datetime.now().timestamp() * 1000)
     body = json.dumps({'type': 'candleSnapshot',
                        'req': {'coin': coin, 'interval': interval,

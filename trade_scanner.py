@@ -285,7 +285,25 @@ HYPE_LOOKBACK, HYPE_ATR_TRAIL, HYPE_TIME_STOP_H = 48, 2.5, 120
 #   SOL  4.5 года: PF 1.01, OOS 0.83, 1/5 лет+, MC 54%         -> УБРАН (края нет)
 #   ZEC  4.5 года: PF 0.99, OOS 0.81, 2/5 лет+, MC 45%         -> УБРАН (PF 2.96 на 7 мес был артефактом)
 #   HYPE 0.6 года: OOS 1.32->0.64, истории для валидации нет    -> УБРАН
-CRYPTO_BREAKOUT = ['ETH']
+# ETH 48h breakout tracker switched off by the 2026-12-14 audit: 62 trades,
+# +2.3R, -26.3R without its top 3, and its R is measured against 2.5*ATR(1h),
+# which is not comparable with the 4h/1d modules. Open positions already in
+# trade_positions.json are still trailed - only new entries stop.
+CRYPTO_BREAKOUT = []
+
+# Modules switched off by the 2026-12-14 audit (owner's decision). Kept in the
+# config dicts on purpose: a module removed from a dict would also stop managing
+# and journalling its OPEN position, orphaning it in scanner_state.json.
+# BTCd-DONCH, BTCd-VOL and BTCd-MOM are in open shorts right now, so they must
+# keep running until those close. New entries are blocked for all of them.
+DISABLED_MODULES = {
+    'BTC-DONCH',                            # +7.4R, but 9 of 14 entries shared with BTC-BOS/BTC-MOM
+    'BTCd-VOL', 'BTCd-MOM', 'BTCd-DONCH',   # n=2/2/4, DONCH PF 0.00; VOL and DONCH enter the same bar
+    'ETH-VOL', 'ETH-DONCH',                 # all 16 / 16 of 17 entries shared with other ETH modules
+    'GOLD-D20', 'GOLD-D55',                 # n=2 each, share entries with GOLD-D10
+    'SPX-RSI5',                             # no closed trade in 150 days
+    'SPX-DIP5',                             # n=1, -1.0R
+}
 POSITIONS = Path(__file__).with_name('trade_positions.json')  # открытые позиции для ведения трейлинга
 JOURNAL = Path(__file__).with_name('trade_journal.json')       # архив закрытых сделок для месячной статистики
 
@@ -947,6 +965,8 @@ def scan_gold_daily(state):
                                     f"🔁 {name}: передвинь стоп на {ns:.1f} (цена {c:.1f}, {(c-pos['entry'])/pos['risk']*d:+.1f}R)"))
                     lines.append(f"{name} в {'лонге' if d==1 else 'шорте'} {r_now:+.1f}R, стоп {pos['stop']:.1f}")
             else:
+                if name in DISABLED_MODULES:
+                    continue   # off by audit: manage open position, take no new one
                 if adx_now < cfg['adx']:
                     lines.append(f"{name} вне рынка (ADX {adx_now:.0f}<{cfg['adx']})")
                     continue
@@ -1048,6 +1068,8 @@ def scan_btc_4h(state):
                                     f"🔁 {name}: передвинь стоп на {ns:,.0f} (цена {c:,.0f}, {(c-pos['entry'])/pos['risk']*d:+.1f}R)"))
                     lines.append(f"{name} в {'лонге' if d==1 else 'шорте'} {r_now:+.1f}R, стоп {pos['stop']:,.0f}")
             else:
+                if name in DISABLED_MODULES:
+                    continue   # off by audit: manage open position, take no new one
                 d = _btc_signal(cfg, bars, adx_now)
                 if d and t > state.get(f'{key}:exit_bar', 0):
                     risk = cfg['stop']*a
@@ -1145,6 +1167,8 @@ def scan_btc_daily(state):
                                     f"🔁 {name}: передвинь стоп на {ns:,.0f} (цена {c:,.0f}, {(c-pos['entry'])/pos['risk']*d:+.1f}R)"))
                     lines.append(f"{name} в {'лонге' if d==1 else 'шорте'} {r_now:+.1f}R, стоп {pos['stop']:,.0f}")
             else:
+                if name in DISABLED_MODULES:
+                    continue   # off by audit: manage open position, take no new one
                 d = _btc1d_signal(cfg, bars)
                 if d and t > state.get(f'{key}:exit_bar', 0):
                     risk = cfg['stop']*a
@@ -1221,6 +1245,8 @@ def scan_eth_4h(state):
                                     f"🔁 {name}: передвинь стоп на {ns:,.1f} (цена {c:,.1f}, {(c-pos['entry'])/pos['risk']*d:+.1f}R)"))
                     lines.append(f"{name} в {'лонге' if d==1 else 'шорте'} {r_now:+.1f}R, стоп {pos['stop']:,.1f}")
             else:
+                if name in DISABLED_MODULES:
+                    continue   # off by audit: manage open position, take no new one
                 lk = cfg['look']; d = 0
                 if i >= max(lk + 2, 205):
                     if cfg['kind'] == 'vol':
@@ -1300,6 +1326,8 @@ def scan_spx_mr2(state):
                 else:
                     lines.append(f"{name} в лонге {r_now:+.1f}R, стоп {pos['stop']:,.0f}")
             else:
+                if name in DISABLED_MODULES:
+                    continue   # off by audit: manage open position, take no new one
                 sig = 0
                 if cfg['kind'] == 'rsi':
                     if r2 < cfg['th'] and c > e200: sig = 1
@@ -2051,6 +2079,10 @@ def main():
             lines.append(msg)
         except Exception as ex:
             lines.append(f'TRAIL   {coin} ОШИБКА: {str(ex)[:80]}')
+    if DISABLED_MODULES:
+        # One compact line instead of a per-module notice on every scan.
+        lines.append('OFF     новых входов нет: ' + ', '.join(sorted(DISABLED_MODULES))
+                     + ' (аудит 2026-12-14; открытые позиции ведутся до закрытия)')
     report = '\n'.join(lines)
     if not quiet:
         print(report)

@@ -1,0 +1,9 @@
+# ключи и личные данные: в репозиторий не попадают
+lighter.json
+telegram.json
+data/
+journal.html
+trades.csv
+.venv/
+__pycache__/
+*.tmp

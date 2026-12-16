@@ -17,35 +17,92 @@ jobs:
       CI: "true"
       TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      # Runtime state lives on its own branch so that `main` carries code only.
+      # Before this split the bot committed state into main every ~28 min: 6983
+      # of the repo's 7020 commits were `state <timestamp>`, every human pull
+      # conflicted on signals.log, and code history was unreadable.
+      STATE_BRANCH: state
     steps:
       - uses: actions/checkout@v4
       - name: scan loop (10 итераций по ~29 минут)
         run: |
+          set -u
           git config user.name "scanner-bot"
           git config user.email "scanner@local"
+
+          # Files the scanner reads and writes. They must sit next to
+          # trade_scanner.py: it resolves them with Path(__file__).with_name().
+          STATE_FILES="scanner_state.json trade_journal.json trade_positions.json
+                       crash_monitor.json sentiment_history.json signals.log"
+
+          # Prints the state branch tip, or nothing when the branch does not
+          # exist yet. Both streams of the fetch go to /dev/null: when it has
+          # objects to transfer git writes progress on stdout, and that text
+          # would be captured together with the sha and corrupt the parent.
+          fetch_state() {
+            git fetch --depth=1 origin \
+              "+refs/heads/$STATE_BRANCH:refs/remotes/origin/$STATE_BRANCH" >/dev/null 2>&1 || true
+            git rev-parse -q --verify "refs/remotes/origin/$STATE_BRANCH" || true
+          }
+
           for i in $(seq 1 10); do
             echo "--- итерация $i: $(date) ---"
-            # Синхронизация состояния. Раньше здесь был `git pull --rebase || true`:
-            # при конфликте по scanner_state.json репозиторий оставался в недоделанном
-            # ребейзе, прогон шёл на СТАРОМ состоянии, позиция "открывалась" заново и
-            # сделка писалась в журнал повторно (отсюда дубли и неверные R в отчёте).
+
+            # 1. Code comes from main. A code push mid-chain is picked up here.
             git rebase --abort 2>/dev/null || true
             git fetch -q origin main && git reset -q --hard origin/main
-            python3 trade_scanner.py --auto --quiet || true
-            git add -A -- '*.json' signals.log 2>/dev/null || true
-            if git commit -qm "state $(date -u +%F_%H%M)"; then
-              pushed=""
-              for try in 1 2 3; do
-                if git push -q origin main; then pushed=ok; break; fi
-                # Нас опередили. Состояние только что отработавшего прогона свежее,
-                # поэтому переносим коммит поверх удалённого, не теряя свои файлы.
-                git fetch -q origin main
-                git reset -q --soft origin/main
-                git add -A -- '*.json' signals.log 2>/dev/null || true
-                git commit -qm "state $(date -u +%F_%H%M) retry$try" || true
+
+            # 2. State comes from the state branch and overwrites whatever main
+            #    still carries. During the migration main holds state files too;
+            #    the state branch is newer, so it has to win. If the branch does
+            #    not exist yet (very first run), the files from main are used and
+            #    the branch is created from them below - nothing is lost.
+            parent=$(fetch_state)
+            if [ -n "$parent" ]; then
+              for f in $(git ls-tree --name-only "refs/remotes/origin/$STATE_BRANCH"); do
+                git checkout -q "refs/remotes/origin/$STATE_BRANCH" -- "$f" 2>/dev/null || true
               done
-              if [ -z "$pushed" ]; then echo "ВНИМАНИЕ: состояние НЕ запушено на итерации $i"; fi
             fi
+
+            python3 trade_scanner.py --auto --quiet || true
+
+            # 3. Commit the state files - and only them - onto the state branch.
+            #    A temporary index keeps the code out of that tree, so the two
+            #    branches never share a file and can never conflict. Built with
+            #    plumbing because the working tree is checked out on main.
+            idx=$(mktemp -u)
+            added=""
+            for f in $STATE_FILES; do
+              if [ -f "$f" ]; then
+                GIT_INDEX_FILE="$idx" git add -f -- "$f" && added=yes
+              fi
+            done
+            if [ -z "$added" ]; then
+              echo "ВНИМАНИЕ: файлов состояния нет, нечего коммитить"
+            else
+              tree=$(GIT_INDEX_FILE="$idx" git write-tree)
+              rm -f "$idx"
+              if [ -n "$parent" ] && [ "$(git rev-parse "$parent^{tree}")" = "$tree" ]; then
+                echo "состояние не изменилось, коммит не нужен"
+              else
+                pushed=""
+                for try in 1 2 3; do
+                  msg="state $(date -u +%F_%H%M)"
+                  if [ -n "$parent" ]; then
+                    commit=$(git commit-tree "$tree" -p "$parent" -m "$msg")
+                  else
+                    commit=$(git commit-tree "$tree" -m "$msg")
+                  fi
+                  if git push -q origin "$commit:refs/heads/$STATE_BRANCH"; then pushed=ok; break; fi
+                  # Someone moved the branch. Our files are the freshest, so we
+                  # re-parent the same tree onto the new tip instead of merging.
+                  echo "пуш состояния отклонён, попытка $try - переношу поверх новой вершины"
+                  parent=$(fetch_state)
+                done
+                if [ -z "$pushed" ]; then echo "ВНИМАНИЕ: состояние НЕ запушено на итерации $i"; fi
+              fi
+            fi
+
             # ВАЖНО: через `[ $i -lt 10 ] && sleep` нельзя - на последней итерации
             # условие ложно, весь список возвращает 1, это же и есть код выхода
             # скрипта, и GitHub помечает прогон упавшим (отсюда письма о сбое).

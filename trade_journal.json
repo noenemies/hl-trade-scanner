@@ -1,0 +1,2945 @@
+[
+ {
+  "coin": "HYPE",
+  "side": "long",
+  "entry": 67.288,
+  "opened_ts": 1784084400,
+  "closed_ts": 1784138923.937965,
+  "r": -0.02,
+  "reason": "stop"
+ },
+ {
+  "coin": "SOL",
+  "side": "long",
+  "entry": 77.99,
+  "opened_ts": 1784088000,
+  "closed_ts": 1784154607.168186,
+  "r": -0.82,
+  "reason": "stop"
+ },
+ {
+  "coin": "ZEC",
+  "side": "long",
+  "entry": 549.78,
+  "opened_ts": 1784044800,
+  "closed_ts": 1784169656.086616,
+  "r": 0.6,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 1927.4,
+  "opened_ts": 1784116800,
+  "closed_ts": 1784197651.378334,
+  "r": -0.9,
+  "reason": "stop"
+ },
+ {
+  "coin": "HYPE",
+  "side": "short",
+  "entry": 63.88,
+  "opened_ts": 1784217600,
+  "closed_ts": 1784284050.615288,
+  "r": 1.96,
+  "reason": "stop"
+ },
+ {
+  "coin": "ZEC",
+  "side": "short",
+  "entry": 537.83,
+  "opened_ts": 1784239200,
+  "closed_ts": 1784300967.470503,
+  "r": -0.37,
+  "reason": "stop"
+ },
+ {
+  "coin": "BNB",
+  "side": "short",
+  "entry": 573.37,
+  "opened_ts": 1784239200,
+  "closed_ts": 1784316194.110373,
+  "r": 1.02,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1824.2,
+  "opened_ts": 1784264400,
+  "closed_ts": 1784316194.265123,
+  "r": -0.9,
+  "reason": "stop"
+ },
+ {
+  "coin": "SOL",
+  "side": "short",
+  "entry": 75.57,
+  "opened_ts": 1784221200,
+  "closed_ts": 1784424342.595246,
+  "r": -0.02,
+  "reason": "stop"
+ },
+ {
+  "coin": "ZEC",
+  "side": "long",
+  "entry": 564.49,
+  "opened_ts": 1784448000,
+  "closed_ts": 1784481797.964996,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 1871.8,
+  "opened_ts": 1784426400,
+  "closed_ts": 1784488563.883896,
+  "r": -0.82,
+  "reason": "stop"
+ },
+ {
+  "coin": "SOL",
+  "side": "long",
+  "entry": 76.176,
+  "opened_ts": 1784426400,
+  "closed_ts": 1784488564.037133,
+  "r": -0.85,
+  "reason": "stop"
+ },
+ {
+  "coin": "HYPE",
+  "side": "long",
+  "entry": 61.282,
+  "opened_ts": 1784448000,
+  "closed_ts": 1784513890.056487,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "BNB",
+  "side": "short",
+  "entry": 564.96,
+  "opened_ts": 1784523600,
+  "closed_ts": 1784549370.821012,
+  "r": -0.85,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 1893.1,
+  "opened_ts": 1784545200,
+  "closed_ts": 1784556135.387708,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "ZEC",
+  "side": "short",
+  "entry": 532.16,
+  "opened_ts": 1784520000,
+  "closed_ts": 1784564613.056627,
+  "r": -0.75,
+  "reason": "stop"
+ },
+ {
+  "coin": "HYPE",
+  "side": "long",
+  "entry": 62.182,
+  "opened_ts": 1784559600,
+  "closed_ts": 1784647468.049797,
+  "r": -0.19,
+  "reason": "stop"
+ },
+ {
+  "coin": "BNB",
+  "side": "long",
+  "entry": 573.77,
+  "opened_ts": 1784559600,
+  "closed_ts": 1784657630.657294,
+  "r": -0.03,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "long",
+  "entry": 66376.0,
+  "opened_ts": 1784660400,
+  "closed_ts": 1784679587.959868,
+  "r": 0.33,
+  "reason": "\u043a\u043e\u043d\u0435\u0446 \u0434\u043d\u044f"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "long",
+  "entry": 66399.0,
+  "opened_ts": 1784683800,
+  "closed_ts": 1784701550.991734,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SOL",
+  "side": "long",
+  "entry": 77.746,
+  "opened_ts": 1784559600,
+  "closed_ts": 1784704935.750784,
+  "r": -0.29,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC",
+  "side": "long",
+  "entry": 66302.0,
+  "opened_ts": 1784656800,
+  "closed_ts": 1784725216.259798,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "HYPE",
+  "side": "short",
+  "entry": 59.02,
+  "opened_ts": 1784696400,
+  "closed_ts": 1784747250.250956,
+  "r": -0.38,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "long",
+  "entry": 66059.0,
+  "opened_ts": 1784732400,
+  "closed_ts": 1784765842.427843,
+  "r": 0.06,
+  "reason": "\u043a\u043e\u043d\u0435\u0446 \u0434\u043d\u044f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 1902.0,
+  "opened_ts": 1784559600,
+  "closed_ts": 1784794562.749817,
+  "r": 0.26,
+  "reason": "stop"
+ },
+ {
+  "coin": "GOLD-DT",
+  "side": "long",
+  "entry": 4133.4,
+  "opened_ts": 1784725200,
+  "closed_ts": 1784809754.502396,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7484.0,
+  "opened_ts": 1784637305.625058,
+  "closed_ts": 1784809755.490765,
+  "r": 0.45,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "BTC",
+  "side": "long",
+  "entry": 66022.0,
+  "opened_ts": 1784732400,
+  "closed_ts": 1784813131.585224,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1903.4,
+  "opened_ts": 1784808000,
+  "closed_ts": 1784880748.781679,
+  "r": 0.13,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC",
+  "side": "long",
+  "entry": 65426.0,
+  "opened_ts": 1784862000,
+  "closed_ts": 1784899349.64064,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-DT",
+  "side": "long",
+  "entry": 4069.6,
+  "opened_ts": 1784899800,
+  "closed_ts": 1784923037.467945,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1857.1,
+  "opened_ts": 1784898000,
+  "closed_ts": 1785003612.719875,
+  "r": -0.45,
+  "reason": "stop"
+ },
+ {
+  "coin": "HYPE",
+  "side": "short",
+  "entry": 56.661,
+  "opened_ts": 1784926800,
+  "closed_ts": 1785003612.930285,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "short",
+  "entry": 64117.0,
+  "opened_ts": 1784955600,
+  "closed_ts": 1785005295.113502,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ZEC",
+  "side": "short",
+  "entry": 520.99,
+  "opened_ts": 1784689200,
+  "closed_ts": 1785006988.829168,
+  "r": 2.14,
+  "reason": "stop"
+ },
+ {
+  "coin": "SOL",
+  "side": "short",
+  "entry": 76.891,
+  "opened_ts": 1784808000,
+  "closed_ts": 1785006989.040326,
+  "r": 1.86,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "short",
+  "entry": 64388.0,
+  "opened_ts": 1785043800,
+  "closed_ts": 1785069477.712588,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "short",
+  "entry": 64438.0,
+  "opened_ts": 1785069000,
+  "closed_ts": 1785079610.743101,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ZEC",
+  "side": "long",
+  "entry": 507.71,
+  "opened_ts": 1785103200,
+  "closed_ts": 1785147195.396254,
+  "r": -0.96,
+  "reason": "stop"
+ },
+ {
+  "coin": "GOLD",
+  "side": "short",
+  "entry": 4056.2,
+  "opened_ts": 1784916000,
+  "closed_ts": 1785155644.119645,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "HYPE",
+  "side": "long",
+  "entry": 59.388,
+  "opened_ts": 1785081600,
+  "closed_ts": 1785162409.118455,
+  "r": -0.02,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "long",
+  "entry": 65234.0,
+  "opened_ts": 1785144600,
+  "closed_ts": 1785164094.851346,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 1897.8,
+  "opened_ts": 1785074400,
+  "closed_ts": 1785165790.206269,
+  "r": 2.7,
+  "reason": "stop"
+ },
+ {
+  "coin": "SOL",
+  "side": "long",
+  "entry": 75.464,
+  "opened_ts": 1785078000,
+  "closed_ts": 1785165790.352601,
+  "r": 0.54,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC",
+  "side": "long",
+  "entry": 65182.0,
+  "opened_ts": 1785157200,
+  "closed_ts": 1785169190.930572,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC",
+  "side": "long",
+  "entry": 64984.0,
+  "opened_ts": 1785171600,
+  "closed_ts": 1785194526.906216,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "long",
+  "entry": 64971.0,
+  "opened_ts": 1785171600,
+  "closed_ts": 1785194527.163063,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-DT",
+  "side": "long",
+  "entry": 4085.8,
+  "opened_ts": 1785168000,
+  "closed_ts": 1785241654.61319,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "short",
+  "entry": 63434.0,
+  "opened_ts": 1785236400,
+  "closed_ts": 1785255207.398445,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SOL",
+  "side": "short",
+  "entry": 74.021,
+  "opened_ts": 1785189600,
+  "closed_ts": 1785255214.129446,
+  "r": 0.03,
+  "reason": "stop"
+ },
+ {
+  "coin": "ZEC",
+  "side": "short",
+  "entry": 478.13,
+  "opened_ts": 1785189600,
+  "closed_ts": 1785255214.641657,
+  "r": 0.24,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1875.2,
+  "opened_ts": 1785200400,
+  "closed_ts": 1785255214.870058,
+  "r": -0.81,
+  "reason": "stop"
+ },
+ {
+  "coin": "HYPE",
+  "side": "short",
+  "entry": 57.411,
+  "opened_ts": 1785164400,
+  "closed_ts": 1785258595.838164,
+  "r": 1.18,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "short",
+  "entry": 63606.0,
+  "opened_ts": 1785279600,
+  "closed_ts": 1785283952.655962,
+  "r": -0.72,
+  "reason": "\u043a\u043e\u043d\u0435\u0446 \u0434\u043d\u044f"
+ },
+ {
+  "coin": "GOLD-DT",
+  "side": "short",
+  "entry": 4029.1,
+  "opened_ts": 1785259800,
+  "closed_ts": 1785327874.035634,
+  "r": -0.28,
+  "reason": "\u043a\u043e\u043d\u0435\u0446 \u0434\u043d\u044f"
+ },
+ {
+  "coin": "BTC",
+  "side": "long",
+  "entry": 64627.0,
+  "opened_ts": 1785330000,
+  "closed_ts": 1785341424.142809,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-DT",
+  "side": "short",
+  "entry": 4016.0,
+  "opened_ts": 1785326400,
+  "closed_ts": 1785344807.11415,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD",
+  "side": "short",
+  "entry": 4038.7,
+  "opened_ts": 1785254400,
+  "closed_ts": 1785353256.20256,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SILVER",
+  "side": "short",
+  "entry": 57.349,
+  "opened_ts": 1785254400,
+  "closed_ts": 1785353256.759949,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "NASDAQ",
+  "side": "short",
+  "entry": 28043.25,
+  "opened_ts": 1785348000,
+  "closed_ts": 1785353256.984651,
+  "r": 0.52,
+  "reason": "nqmr-RSI2"
+ },
+ {
+  "coin": "ZEC",
+  "side": "short",
+  "entry": 453.83,
+  "opened_ts": 1785294000,
+  "closed_ts": 1785353262.694735,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC",
+  "side": "long",
+  "entry": 64474.0,
+  "opened_ts": 1785348000,
+  "closed_ts": 1785356661.734256,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "short",
+  "entry": 64079.0,
+  "opened_ts": 1785335400,
+  "closed_ts": 1785370154.338223,
+  "r": 0.24,
+  "reason": "\u043a\u043e\u043d\u0435\u0446 \u0434\u043d\u044f"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "short",
+  "entry": 63676.0,
+  "opened_ts": 1785371400,
+  "closed_ts": 1785378607.018419,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "short",
+  "entry": 63968.0,
+  "opened_ts": 1785393000,
+  "closed_ts": 1785403959.959204,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "HYPE",
+  "side": "short",
+  "entry": 53.111,
+  "opened_ts": 1785351600,
+  "closed_ts": 1785434412.388373,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "NASDAQ",
+  "side": "short",
+  "entry": 28160.25,
+  "opened_ts": 1785420000,
+  "closed_ts": 1785439476.702879,
+  "r": -0.33,
+  "reason": "nqmr-\u0437\u0430\u043a\u0440\u044b\u0442\u0438\u0435 14:00 CT"
+ },
+ {
+  "coin": "SOL",
+  "side": "long",
+  "entry": 74.645,
+  "opened_ts": 1785416400,
+  "closed_ts": 1785485123.800371,
+  "r": -0.82,
+  "reason": "stop"
+ },
+ {
+  "coin": "HYPE",
+  "side": "long",
+  "entry": 55.967,
+  "opened_ts": 1785448800,
+  "closed_ts": 1785485124.087545,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "ZEC",
+  "side": "short",
+  "entry": 453.92,
+  "opened_ts": 1785506400,
+  "closed_ts": 1785561216.260092,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "short",
+  "entry": 62990.0,
+  "opened_ts": 1785553200,
+  "closed_ts": 1785630470.179443,
+  "r": 0.71,
+  "reason": "\u043a\u043e\u043d\u0435\u0446 \u0434\u043d\u044f"
+ },
+ {
+  "coin": "SOL",
+  "side": "short",
+  "entry": 71.897,
+  "opened_ts": 1785603600,
+  "closed_ts": 1785630474.027416,
+  "r": -0.18,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC",
+  "side": "short",
+  "entry": 62982.0,
+  "opened_ts": 1785596400,
+  "closed_ts": 1785640588.453315,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1866.1,
+  "opened_ts": 1785502800,
+  "closed_ts": 1785640592.224011,
+  "r": 0.26,
+  "reason": "stop"
+ },
+ {
+  "coin": "HYPE",
+  "side": "short",
+  "entry": 52.282,
+  "opened_ts": 1785524400,
+  "closed_ts": 1785691219.742836,
+  "r": 0.01,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC",
+  "side": "short",
+  "entry": 63011.0,
+  "opened_ts": 1785668400,
+  "closed_ts": 1785701327.300424,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DT",
+  "side": "short",
+  "entry": 63165.0,
+  "opened_ts": 1785659400,
+  "closed_ts": 1785701327.774136,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ZEC",
+  "side": "long",
+  "entry": 485.01,
+  "opened_ts": 1785697200,
+  "closed_ts": 1785723273.096383,
+  "r": -0.45,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 1889.8,
+  "opened_ts": 1785704400,
+  "closed_ts": 1785723273.291331,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "SOL",
+  "side": "long",
+  "entry": 73.95,
+  "opened_ts": 1785704400,
+  "closed_ts": 1785723273.442926,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7338.0,
+  "opened_ts": 1785414090.102838,
+  "closed_ts": 1785760597.385611,
+  "r": 0.99,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 62534.0,
+  "opened_ts": 1785744000,
+  "closed_ts": 1785774102.760436,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 63661.0,
+  "opened_ts": 1785758400,
+  "closed_ts": 1785961423.213286,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SPX-TOM",
+  "side": "long",
+  "entry": 7489.72021484375,
+  "opened_ts": 1785504600,
+  "closed_ts": 1786023848.429926,
+  "r": 1.31,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 5\u0434"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 1894.7,
+  "opened_ts": 1785945600,
+  "closed_ts": 1786126393.760197,
+  "r": 0.46,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1909.9,
+  "opened_ts": 1786316400,
+  "closed_ts": 1786323749.296418,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "long",
+  "entry": 1916.1,
+  "opened_ts": 1785945600,
+  "closed_ts": 1786377752.567247,
+  "r": -0.67,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "long",
+  "entry": 64796.0,
+  "opened_ts": 1785945600,
+  "closed_ts": 1786392952.661291,
+  "r": -0.58,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 64796.0,
+  "opened_ts": 1785945600,
+  "closed_ts": 1786392952.662244,
+  "r": -0.58,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7756.75,
+  "opened_ts": 1786018786.220484,
+  "closed_ts": 1786452013.407144,
+  "r": 0.13,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 64359.0,
+  "opened_ts": 1786435200,
+  "closed_ts": 1786465519.43577,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1896.9,
+  "opened_ts": 1786366800,
+  "closed_ts": 1786490844.807491,
+  "r": 0.47,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 63560.0,
+  "opened_ts": 1786478400,
+  "closed_ts": 1786551584.575446,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 63424.0,
+  "opened_ts": 1786536000,
+  "closed_ts": 1786563405.637844,
+  "r": -0.81,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "long",
+  "entry": 1875.7,
+  "opened_ts": 1786363200,
+  "closed_ts": 1786652818.291561,
+  "r": -0.36,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 1888.7,
+  "opened_ts": 1786896000,
+  "closed_ts": 1786914316.172273,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1874.8,
+  "opened_ts": 1786914000,
+  "closed_ts": 1786932869.498076,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7756.0,
+  "opened_ts": 1786538074.156648,
+  "closed_ts": 1786969993.032151,
+  "r": 0.51,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "short",
+  "entry": 64030.0,
+  "opened_ts": 1786377600,
+  "closed_ts": 1786997016.267119,
+  "r": -0.2,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 63417.0,
+  "opened_ts": 1786550400,
+  "closed_ts": 1786997016.268104,
+  "r": -0.85,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "short",
+  "entry": 63584.0,
+  "opened_ts": 1786449600,
+  "closed_ts": 1786997016.268948,
+  "r": -0.55,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 1901.5,
+  "opened_ts": 1786932000,
+  "closed_ts": 1787022329.709092,
+  "r": -0.48,
+  "reason": "stop"
+ },
+ {
+  "coin": "NDX-IBS",
+  "side": "long",
+  "entry": 29487.7890625,
+  "opened_ts": 1785936600,
+  "closed_ts": 1787067872.637744,
+  "r": 0.39,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 10\u0434"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 64147.0,
+  "opened_ts": 1787011200,
+  "closed_ts": 1787069558.646947,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "long",
+  "entry": 1886.0,
+  "opened_ts": 1786636800,
+  "closed_ts": 1787155599.907132,
+  "r": 14.43,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "long",
+  "entry": 64820.0,
+  "opened_ts": 1787054400,
+  "closed_ts": 1787155600.653466,
+  "r": 15.64,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 64696.0,
+  "opened_ts": 1787083200,
+  "closed_ts": 1787155600.654511,
+  "r": 16.24,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "long",
+  "entry": 2085.3,
+  "opened_ts": 1787140800,
+  "closed_ts": 1787169114.901161,
+  "r": 5.14,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "long",
+  "entry": 2085.3,
+  "opened_ts": 1787140800,
+  "closed_ts": 1787169114.902388,
+  "r": 4.16,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "long",
+  "entry": 68532.0,
+  "opened_ts": 1787140800,
+  "closed_ts": 1787169115.549119,
+  "r": 4.79,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "long",
+  "entry": 2085.3,
+  "opened_ts": 1787140800,
+  "closed_ts": 1787184304.783961,
+  "r": 6.43,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "BTCd-MOM",
+  "side": "short",
+  "entry": 63492.0,
+  "opened_ts": 1785715200,
+  "closed_ts": 1787184305.187169,
+  "r": -0.92,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "long",
+  "entry": 2253.5,
+  "opened_ts": 1787169600,
+  "closed_ts": 1787197801.736786,
+  "r": 1.84,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "long",
+  "entry": 2253.5,
+  "opened_ts": 1787169600,
+  "closed_ts": 1787197801.73819,
+  "r": 1.1,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTCd-VOL",
+  "side": "long",
+  "entry": 69323.0,
+  "opened_ts": 1787097600,
+  "closed_ts": 1787270379.444859,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTCd-DONCH",
+  "side": "long",
+  "entry": 69323.0,
+  "opened_ts": 1787097600,
+  "closed_ts": 1787270379.446854,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 1935.8,
+  "opened_ts": 1787140800,
+  "closed_ts": 1787314245.581311,
+  "r": 21.05,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTCd-DONCH",
+  "side": "long",
+  "entry": 72996.0,
+  "opened_ts": 1787184000,
+  "closed_ts": 1787358121.313985,
+  "r": 0.01,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2516.1,
+  "opened_ts": 1787346000,
+  "closed_ts": 1787380054.472317,
+  "r": -0.88,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "long",
+  "entry": 2518.3,
+  "opened_ts": 1787342400,
+  "closed_ts": 1787472823.0921,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "long",
+  "entry": 2518.3,
+  "opened_ts": 1787342400,
+  "closed_ts": 1787472823.094242,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2496.3,
+  "opened_ts": 1787569200,
+  "closed_ts": 1787667607.043077,
+  "r": -0.77,
+  "reason": "stop"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7766.0,
+  "opened_ts": 1787056057.914873,
+  "closed_ts": 1787833262.5266,
+  "r": -0.61,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "long",
+  "entry": 68532.0,
+  "opened_ts": 1787140800,
+  "closed_ts": 1788020236.47286,
+  "r": 5.99,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 68532.0,
+  "opened_ts": 1787140800,
+  "closed_ts": 1788020236.475016,
+  "r": 5.99,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "long",
+  "entry": 2253.5,
+  "opened_ts": 1787169600,
+  "closed_ts": 1788048911.361433,
+  "r": 2.3,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "long",
+  "entry": 71902.0,
+  "opened_ts": 1787212800,
+  "closed_ts": 1788095323.347303,
+  "r": 2.49,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2530.4,
+  "opened_ts": 1788105600,
+  "closed_ts": 1788113347.405439,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "long",
+  "entry": 2457.3,
+  "opened_ts": 1788033600,
+  "closed_ts": 1788135263.211292,
+  "r": -0.67,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2417.5,
+  "opened_ts": 1788130800,
+  "closed_ts": 1788191652.708021,
+  "r": -0.86,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 77827.0,
+  "opened_ts": 1788004800,
+  "closed_ts": 1788294267.385914,
+  "r": -0.66,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "long",
+  "entry": 2417.5,
+  "opened_ts": 1788120000,
+  "closed_ts": 1788351637.289263,
+  "r": -0.58,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 4329.5,
+  "opened_ts": 1788278400,
+  "closed_ts": 1788356728.813528,
+  "r": -0.57,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2376.6,
+  "opened_ts": 1788339600,
+  "closed_ts": 1788365160.414487,
+  "r": -0.92,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "short",
+  "entry": 2382.0,
+  "opened_ts": 1788336000,
+  "closed_ts": 1788452756.11769,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "short",
+  "entry": 2382.0,
+  "opened_ts": 1788336000,
+  "closed_ts": 1788452756.118997,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "long",
+  "entry": 2517.3,
+  "opened_ts": 1788436800,
+  "closed_ts": 1788454443.24314,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "long",
+  "entry": 81311.0,
+  "opened_ts": 1788436800,
+  "closed_ts": 1788454443.956234,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 81311.0,
+  "opened_ts": 1788436800,
+  "closed_ts": 1788454443.957565,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "long",
+  "entry": 4491.9,
+  "opened_ts": 1788436800,
+  "closed_ts": 1788527012.789173,
+  "r": -0.86,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2489.7,
+  "opened_ts": 1788444000,
+  "closed_ts": 1788527015.673357,
+  "r": -0.2,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "long",
+  "entry": 81698.0,
+  "opened_ts": 1788451200,
+  "closed_ts": 1788538815.568578,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7723.5,
+  "opened_ts": 1788191650.773669,
+  "closed_ts": 1788783407.011864,
+  "r": 0.25,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 79378.0,
+  "opened_ts": 1788523200,
+  "closed_ts": 1788855076.100232,
+  "r": -0.5,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2458.7,
+  "opened_ts": 1788872400,
+  "closed_ts": 1788883766.25205,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 4375.2,
+  "opened_ts": 1788883200,
+  "closed_ts": 1788940154.143184,
+  "r": -0.58,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2519.9,
+  "opened_ts": 1788940800,
+  "closed_ts": 1788953073.890386,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "SPX-TOM",
+  "side": "long",
+  "entry": 7686.14013671875,
+  "opened_ts": 1788183000,
+  "closed_ts": 1788961513.170431,
+  "r": -0.1,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 5\u0434"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "long",
+  "entry": 2479.9,
+  "opened_ts": 1788638400,
+  "closed_ts": 1789056106.825196,
+  "r": -0.95,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 78438.0,
+  "opened_ts": 1788840000,
+  "closed_ts": 1789056107.376297,
+  "r": -0.9,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2413.2,
+  "opened_ts": 1789041600,
+  "closed_ts": 1789064556.246568,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "short",
+  "entry": 76533.0,
+  "opened_ts": 1789070400,
+  "closed_ts": 1789143849.056619,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2629.9,
+  "opened_ts": 1789131600,
+  "closed_ts": 1789143853.031001,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2539.0,
+  "opened_ts": 1789408800,
+  "closed_ts": 1789430974.066125,
+  "r": -0.49,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 77132.0,
+  "opened_ts": 1789056000,
+  "closed_ts": 1789474830.673835,
+  "r": -0.25,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "long",
+  "entry": 2558.9,
+  "opened_ts": 1789128000,
+  "closed_ts": 1789488341.498132,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "long",
+  "entry": 2440.2,
+  "opened_ts": 1789041600,
+  "closed_ts": 1789488341.499646,
+  "r": -0.32,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "long",
+  "entry": 2558.9,
+  "opened_ts": 1789128000,
+  "closed_ts": 1789488341.50103,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTCd-DONCH",
+  "side": "long",
+  "entry": 78383.0,
+  "opened_ts": 1787270400,
+  "closed_ts": 1789517032.298829,
+  "r": -0.64,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2452.5,
+  "opened_ts": 1789477200,
+  "closed_ts": 1789611874.581108,
+  "r": 0.36,
+  "reason": "stop"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7715.5,
+  "opened_ts": 1788785095.95374,
+  "closed_ts": 1789648979.788747,
+  "r": -1.1,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 80728.0,
+  "opened_ts": 1789732800,
+  "closed_ts": 1789750217.0598,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "long",
+  "entry": 80728.0,
+  "opened_ts": 1789732800,
+  "closed_ts": 1789750217.060864,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2505.4,
+  "opened_ts": 1789718400,
+  "closed_ts": 1789873384.848363,
+  "r": 2.82,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "long",
+  "entry": 84921.0,
+  "opened_ts": 1789977600,
+  "closed_ts": 1789995636.325631,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 81228.0,
+  "opened_ts": 1789747200,
+  "closed_ts": 1789995636.32732,
+  "r": 0.32,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "long",
+  "entry": 81228.0,
+  "opened_ts": 1789747200,
+  "closed_ts": 1789995636.328859,
+  "r": 0.26,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2692.2,
+  "opened_ts": 1789948800,
+  "closed_ts": 1790057652.494293,
+  "r": 0.46,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "long",
+  "entry": 2637.7,
+  "opened_ts": 1789747200,
+  "closed_ts": 1790179660.024878,
+  "r": 0.26,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 85985.0,
+  "opened_ts": 1789992000,
+  "closed_ts": 1790179660.832017,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "long",
+  "entry": 2637.7,
+  "opened_ts": 1789747200,
+  "closed_ts": 1790194857.415957,
+  "r": 0.06,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "long",
+  "entry": 2478.5,
+  "opened_ts": 1789689600,
+  "closed_ts": 1790194857.417709,
+  "r": 2.12,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "long",
+  "entry": 85985.0,
+  "opened_ts": 1789992000,
+  "closed_ts": 1790194857.754783,
+  "r": -0.83,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2677.3,
+  "opened_ts": 1790172000,
+  "closed_ts": 1790265761.703673,
+  "r": -0.37,
+  "reason": "stop"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 4264.1,
+  "opened_ts": 1790236800,
+  "closed_ts": 1790559360.641984,
+  "r": 0.1,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 4213.6,
+  "opened_ts": 1790553600,
+  "closed_ts": 1790562731.334767,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 4195.2,
+  "opened_ts": 1790553600,
+  "closed_ts": 1790566102.368631,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 4198.3,
+  "opened_ts": 1790553600,
+  "closed_ts": 1790569473.033516,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 84488.0,
+  "opened_ts": 1790179200,
+  "closed_ts": 1790582972.07151,
+  "r": -0.81,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2657.0,
+  "opened_ts": 1790557200,
+  "closed_ts": 1790601535.446682,
+  "r": -0.57,
+  "reason": "stop"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7774.75,
+  "opened_ts": 1790252237.559645,
+  "closed_ts": 1790685492.233786,
+  "r": 0.18,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 4197.6,
+  "opened_ts": 1790553600,
+  "closed_ts": 1790707321.169668,
+  "r": 0.48,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2744.0,
+  "opened_ts": 1790913600,
+  "closed_ts": 1790958678.250849,
+  "r": -0.81,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "long",
+  "entry": 86076.0,
+  "opened_ts": 1790913600,
+  "closed_ts": 1790972165.60245,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "long",
+  "entry": 2684.7,
+  "opened_ts": 1790193600,
+  "closed_ts": 1791072286.154455,
+  "r": 0.02,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2665.1,
+  "opened_ts": 1790964000,
+  "closed_ts": 1791155365.77071,
+  "r": -0.89,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2731.0,
+  "opened_ts": 1791151200,
+  "closed_ts": 1791177297.622616,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7719.5,
+  "opened_ts": 1790864307.0485,
+  "closed_ts": 1791289858.084279,
+  "r": 0.54,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "SPX-TOM",
+  "side": "long",
+  "entry": 7651.5400390625,
+  "opened_ts": 1790775000,
+  "closed_ts": 1791302889.541657,
+  "r": 0.93,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 5\u0434"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "long",
+  "entry": 2694.1,
+  "opened_ts": 1791072000,
+  "closed_ts": 1791346125.161799,
+  "r": -0.74,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 83068.0,
+  "opened_ts": 1790582400,
+  "closed_ts": 1791346126.401356,
+  "r": 0.93,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "long",
+  "entry": 86076.0,
+  "opened_ts": 1790913600,
+  "closed_ts": 1791346126.402887,
+  "r": -0.68,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "short",
+  "entry": 2610.5,
+  "opened_ts": 1791331200,
+  "closed_ts": 1791347811.345872,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "short",
+  "entry": 2610.5,
+  "opened_ts": 1791331200,
+  "closed_ts": 1791347811.347496,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "long",
+  "entry": 4172.4,
+  "opened_ts": 1791273600,
+  "closed_ts": 1791367850.400903,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 84113.0,
+  "opened_ts": 1791345600,
+  "closed_ts": 1791447686.160045,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "short",
+  "entry": 2577.6,
+  "opened_ts": 1791360000,
+  "closed_ts": 1791477865.193509,
+  "r": 0.67,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2656.4,
+  "opened_ts": 1791334800,
+  "closed_ts": 1791496972.241524,
+  "r": 6.08,
+  "reason": "stop"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 4103.3,
+  "opened_ts": 1791374400,
+  "closed_ts": 1791509671.813547,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "short",
+  "entry": 81009.0,
+  "opened_ts": 1791460800,
+  "closed_ts": 1791555030.856509,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 81009.0,
+  "opened_ts": 1791460800,
+  "closed_ts": 1791555030.857968,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "short",
+  "entry": 82728.0,
+  "opened_ts": 1791417600,
+  "closed_ts": 1791736610.310783,
+  "r": -0.47,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "short",
+  "entry": 2577.6,
+  "opened_ts": 1791360000,
+  "closed_ts": 1791750094.641132,
+  "r": 0.43,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 2577.6,
+  "opened_ts": 1791360000,
+  "closed_ts": 1791750094.642452,
+  "r": 0.53,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2534.2,
+  "opened_ts": 1791730800,
+  "closed_ts": 1791756851.749885,
+  "r": -0.46,
+  "reason": "stop"
+ },
+ {
+  "coin": "GOLD-D10",
+  "side": "short",
+  "entry": 4328.0,
+  "opened_ts": 1788220800,
+  "closed_ts": 1791763589.983977,
+  "r": 0.67,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 40 \u0434\u043d\u0435\u0439"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "long",
+  "entry": 4190.0,
+  "opened_ts": 1791518400,
+  "closed_ts": 1791796074.358814,
+  "r": -0.22,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2566.2,
+  "opened_ts": 1791777600,
+  "closed_ts": 1791820435.911153,
+  "r": -0.98,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "long",
+  "entry": 83869.0,
+  "opened_ts": 1791720000,
+  "closed_ts": 1791822121.476182,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2489.2,
+  "opened_ts": 1791838800,
+  "closed_ts": 1791861752.973941,
+  "r": 0.45,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "short",
+  "entry": 81812.0,
+  "opened_ts": 1791835200,
+  "closed_ts": 1791865120.403933,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 81812.0,
+  "opened_ts": 1791835200,
+  "closed_ts": 1791865120.405994,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 2535.6,
+  "opened_ts": 1791748800,
+  "closed_ts": 1791888910.304862,
+  "r": -0.02,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 4145.5,
+  "opened_ts": 1791964800,
+  "closed_ts": 1791986087.617277,
+  "r": -0.03,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 4096.1,
+  "opened_ts": 1791979200,
+  "closed_ts": 1791989459.368336,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 4092.6,
+  "opened_ts": 1791979200,
+  "closed_ts": 1791992843.150221,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 81603.0,
+  "opened_ts": 1791979200,
+  "closed_ts": 1791996213.684722,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 4084.1,
+  "opened_ts": 1791979200,
+  "closed_ts": 1791996214.037764,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2379.1,
+  "opened_ts": 1792029600,
+  "closed_ts": 1792081552.597733,
+  "r": -0.34,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTCd-DONCH",
+  "side": "long",
+  "entry": 86662.0,
+  "opened_ts": 1789948800,
+  "closed_ts": 1792110236.814364,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "short",
+  "entry": 2359.0,
+  "opened_ts": 1792022400,
+  "closed_ts": 1792152397.751767,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 2499.6,
+  "opened_ts": 1791878400,
+  "closed_ts": 1792152397.753947,
+  "r": 0.15,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "short",
+  "entry": 2359.0,
+  "opened_ts": 1792022400,
+  "closed_ts": 1792152397.755995,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "short",
+  "entry": 80911.0,
+  "opened_ts": 1792022400,
+  "closed_ts": 1792152398.630911,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2379.6,
+  "opened_ts": 1792270800,
+  "closed_ts": 1792289042.415309,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2336.2,
+  "opened_ts": 1792350000,
+  "closed_ts": 1792364931.148228,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTCd-MOM",
+  "side": "long",
+  "entry": 69323.0,
+  "opened_ts": 1787097600,
+  "closed_ts": 1792368311.46527,
+  "r": 4.0,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0434\u043d\u0435\u0439"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 81811.0,
+  "opened_ts": 1791993600,
+  "closed_ts": 1792396995.225442,
+  "r": -0.69,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7768.25,
+  "opened_ts": 1792068035.183201,
+  "closed_ts": 1792412172.785814,
+  "r": 0.18,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "BTCd-VOL",
+  "side": "long",
+  "entry": 72996.0,
+  "opened_ts": 1787184000,
+  "closed_ts": 1792454999.889384,
+  "r": 1.98,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0434\u043d\u0435\u0439"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 2430.3,
+  "opened_ts": 1792152000,
+  "closed_ts": 1792512774.332762,
+  "r": -0.21,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 2436.2,
+  "opened_ts": 1792512000,
+  "closed_ts": 1792598817.515867,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 82324.0,
+  "opened_ts": 1792396800,
+  "closed_ts": 1792598818.180202,
+  "r": -0.87,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2471.8,
+  "opened_ts": 1792504800,
+  "closed_ts": 1792636009.076789,
+  "r": -0.07,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "long",
+  "entry": 84455.0,
+  "opened_ts": 1792598400,
+  "closed_ts": 1792642747.780538,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "long",
+  "entry": 2512.6,
+  "opened_ts": 1792584000,
+  "closed_ts": 1792671556.248434,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "long",
+  "entry": 2512.6,
+  "opened_ts": 1792584000,
+  "closed_ts": 1792671556.25029,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "long",
+  "entry": 83488.0,
+  "opened_ts": 1792569600,
+  "closed_ts": 1792671557.646775,
+  "r": -0.95,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7679.5,
+  "opened_ts": 1792413865.283546,
+  "closed_ts": 1792759139.707701,
+  "r": 0.98,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2379.7,
+  "opened_ts": 1792684800,
+  "closed_ts": 1792887391.548891,
+  "r": 0.66,
+  "reason": "stop"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 4114.1,
+  "opened_ts": 1792483200,
+  "closed_ts": 1793112540.172917,
+  "r": 1.83,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "short",
+  "entry": 79789.0,
+  "opened_ts": 1792843200,
+  "closed_ts": 1793189387.715275,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 82221.0,
+  "opened_ts": 1792641600,
+  "closed_ts": 1793189387.717606,
+  "r": 0.25,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "short",
+  "entry": 79789.0,
+  "opened_ts": 1792843200,
+  "closed_ts": 1793189387.719742,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "short",
+  "entry": 2305.6,
+  "opened_ts": 1792843200,
+  "closed_ts": 1793232644.181624,
+  "r": -0.91,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "long",
+  "entry": 4060.8,
+  "opened_ts": 1793102400,
+  "closed_ts": 1793254559.971661,
+  "r": -0.7,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7690.0,
+  "opened_ts": 1793017251.502816,
+  "closed_ts": 1793276462.00182,
+  "r": 0.58,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 80535.0,
+  "opened_ts": 1793188800,
+  "closed_ts": 1793305657.703268,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "short",
+  "entry": 77947.0,
+  "opened_ts": 1793304000,
+  "closed_ts": 1793320829.568748,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 77947.0,
+  "opened_ts": 1793304000,
+  "closed_ts": 1793320829.570674,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D20",
+  "side": "short",
+  "entry": 4129.4,
+  "opened_ts": 1790553600,
+  "closed_ts": 1793407791.466458,
+  "r": 0.68,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D55",
+  "side": "short",
+  "entry": 4025.5,
+  "opened_ts": 1792627200,
+  "closed_ts": 1793407791.468794,
+  "r": 0.1,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D10",
+  "side": "short",
+  "entry": 4025.5,
+  "opened_ts": 1792627200,
+  "closed_ts": 1793407791.471018,
+  "r": 0.1,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 2494.0,
+  "opened_ts": 1792598400,
+  "closed_ts": 1793478230.171906,
+  "r": 3.21,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2256.7,
+  "opened_ts": 1793304000,
+  "closed_ts": 1793498470.089572,
+  "r": -0.23,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2269.0,
+  "opened_ts": 1793494800,
+  "closed_ts": 1793538232.270726,
+  "r": -0.61,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2289.1,
+  "opened_ts": 1793581200,
+  "closed_ts": 1793606841.330242,
+  "r": -0.34,
+  "reason": "stop"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 3977.5,
+  "opened_ts": 1793332800,
+  "closed_ts": 1793628442.699763,
+  "r": 0.44,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "short",
+  "entry": 2305.6,
+  "opened_ts": 1792843200,
+  "closed_ts": 1793733065.820394,
+  "r": 0.07,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "long",
+  "entry": 4020.4,
+  "opened_ts": 1793764800,
+  "closed_ts": 1793776845.484127,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "long",
+  "entry": 4028.5,
+  "opened_ts": 1793764800,
+  "closed_ts": 1793780217.626526,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 2254.8,
+  "opened_ts": 1793476800,
+  "closed_ts": 1793805059.530753,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "short",
+  "entry": 2251.9,
+  "opened_ts": 1793304000,
+  "closed_ts": 1793805059.533039,
+  "r": -0.8,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 78200.0,
+  "opened_ts": 1793318400,
+  "closed_ts": 1793808441.574975,
+  "r": -0.32,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "long",
+  "entry": 2425.6,
+  "opened_ts": 1793793600,
+  "closed_ts": 1793810128.670509,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "long",
+  "entry": 2425.6,
+  "opened_ts": 1793793600,
+  "closed_ts": 1793810128.672989,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SPX-TOM",
+  "side": "long",
+  "entry": 7580.06982421875,
+  "opened_ts": 1793367000,
+  "closed_ts": 1793899987.669518,
+  "r": 0.7,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 5\u0434"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 2323.5,
+  "opened_ts": 1793779200,
+  "closed_ts": 1793899989.583379,
+  "r": 1.12,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 2251.1,
+  "opened_ts": 1793880000,
+  "closed_ts": 1793901672.965904,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 80478.0,
+  "opened_ts": 1793822400,
+  "closed_ts": 1793901673.598611,
+  "r": 0.4,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "long",
+  "entry": 4023.5,
+  "opened_ts": 1793764800,
+  "closed_ts": 1793929326.088063,
+  "r": 0.46,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7626.0,
+  "opened_ts": 1793626752.758444,
+  "closed_ts": 1793970985.358464,
+  "r": 0.84,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "short",
+  "entry": 2125.8,
+  "opened_ts": 1794168000,
+  "closed_ts": 1794184267.454765,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 2261.2,
+  "opened_ts": 1793894400,
+  "closed_ts": 1794184267.455962,
+  "r": 0.31,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "short",
+  "entry": 2125.8,
+  "opened_ts": 1794168000,
+  "closed_ts": 1794184267.457043,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 2126.3,
+  "opened_ts": 1794171600,
+  "closed_ts": 1794259401.785411,
+  "r": -0.47,
+  "reason": "stop"
+ },
+ {
+  "coin": "GOLD-D10",
+  "side": "long",
+  "entry": 4087.4,
+  "opened_ts": 1793836800,
+  "closed_ts": 1794355661.668502,
+  "r": -0.45,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7359.0,
+  "opened_ts": 1793972673.187829,
+  "closed_ts": 1794409327.816149,
+  "r": 1.2,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 3994.7,
+  "opened_ts": 1794412800,
+  "closed_ts": 1794498807.10135,
+  "r": 0.77,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1933.2,
+  "opened_ts": 1794538800,
+  "closed_ts": 1794585427.077629,
+  "r": -0.65,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1852.8,
+  "opened_ts": 1794664800,
+  "closed_ts": 1794711715.594673,
+  "r": 0.69,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 76370.0,
+  "opened_ts": 1793894400,
+  "closed_ts": 1794773485.045995,
+  "r": 4.71,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 3848.7,
+  "opened_ts": 1794657600,
+  "closed_ts": 1794785282.286344,
+  "r": -0.19,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "short",
+  "entry": 74821.0,
+  "opened_ts": 1794168000,
+  "closed_ts": 1795047956.170349,
+  "r": 7.58,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "short",
+  "entry": 74821.0,
+  "opened_ts": 1794168000,
+  "closed_ts": 1795047956.17157,
+  "r": 6.06,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 2139.0,
+  "opened_ts": 1794182400,
+  "closed_ts": 1795061435.065086,
+  "r": 4.83,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1748.4,
+  "opened_ts": 1795017600,
+  "closed_ts": 1795072050.841913,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "short",
+  "entry": 2022.7,
+  "opened_ts": 1794312000,
+  "closed_ts": 1795191308.468535,
+  "r": 3.75,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "short",
+  "entry": 2022.7,
+  "opened_ts": 1794312000,
+  "closed_ts": 1795191308.469959,
+  "r": 3.75,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 60 \u0431\u0430\u0440\u043e\u0432"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1654.2,
+  "opened_ts": 1795186800,
+  "closed_ts": 1795257767.73266,
+  "r": 0.4,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "short",
+  "entry": 1607.3,
+  "opened_ts": 1795190400,
+  "closed_ts": 1795283600.522775,
+  "r": -0.94,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 1803.5,
+  "opened_ts": 1795060800,
+  "closed_ts": 1795283600.523649,
+  "r": 1.11,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "short",
+  "entry": 1607.3,
+  "opened_ts": 1795190400,
+  "closed_ts": 1795283600.526633,
+  "r": -0.73,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "short",
+  "entry": 61962.0,
+  "opened_ts": 1795118400,
+  "closed_ts": 1795283601.310745,
+  "r": 0.5,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 65330.0,
+  "opened_ts": 1794772800,
+  "closed_ts": 1795283601.311794,
+  "r": 1.55,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "short",
+  "entry": 61962.0,
+  "opened_ts": 1795118400,
+  "closed_ts": 1795283601.312673,
+  "r": 0.4,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "short",
+  "entry": 3764.0,
+  "opened_ts": 1794988800,
+  "closed_ts": 1795286972.525794,
+  "r": 1.77,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 1686.2,
+  "opened_ts": 1795276800,
+  "closed_ts": 1795459054.676624,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 60331.0,
+  "opened_ts": 1795276800,
+  "closed_ts": 1795459055.248974,
+  "r": -0.99,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SPX-DIP5",
+  "side": "long",
+  "entry": 7353.72998046875,
+  "opened_ts": 1793889000,
+  "closed_ts": 1795459055.680932,
+  "r": -1.0,
+  "reason": "\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SP500",
+  "side": "long",
+  "entry": 7442.25,
+  "opened_ts": 1794939941.217064,
+  "closed_ts": 1795632359.521903,
+  "r": -0.84,
+  "reason": "spxmr"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1657.5,
+  "opened_ts": 1795568400,
+  "closed_ts": 1795632362.117463,
+  "r": -0.39,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "short",
+  "entry": 58699.0,
+  "opened_ts": 1795579200,
+  "closed_ts": 1795667032.39119,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 1730.6,
+  "opened_ts": 1795449600,
+  "closed_ts": 1795752098.058354,
+  "r": -0.23,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 61239.0,
+  "opened_ts": 1795449600,
+  "closed_ts": 1795784237.132629,
+  "r": -0.29,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1625.1,
+  "opened_ts": 1795939200,
+  "closed_ts": 1795961317.886243,
+  "r": -0.71,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "short",
+  "entry": 58078.0,
+  "opened_ts": 1796054400,
+  "closed_ts": 1796136334.596539,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 60089.0,
+  "opened_ts": 1795780800,
+  "closed_ts": 1796136334.598031,
+  "r": -0.48,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 1723.5,
+  "opened_ts": 1795766400,
+  "closed_ts": 1796141395.890184,
+  "r": 0.05,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D20",
+  "side": "short",
+  "entry": 3742.2,
+  "opened_ts": 1794960000,
+  "closed_ts": 1796374371.837637,
+  "r": 0.12,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D55",
+  "side": "short",
+  "entry": 3742.2,
+  "opened_ts": 1794960000,
+  "closed_ts": 1796374371.838551,
+  "r": 0.12,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "GOLD-D10",
+  "side": "short",
+  "entry": 3742.2,
+  "opened_ts": 1794960000,
+  "closed_ts": 1796374371.839484,
+  "r": 0.12,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1281.7,
+  "opened_ts": 1796472000,
+  "closed_ts": 1796529960.391273,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "ETH-DONCH",
+  "side": "short",
+  "entry": 1521.5,
+  "opened_ts": 1796284800,
+  "closed_ts": 1796587575.874094,
+  "r": 0.68,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-VOL",
+  "side": "short",
+  "entry": 1521.5,
+  "opened_ts": 1796284800,
+  "closed_ts": 1796631346.848479,
+  "r": 0.34,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH-MOM",
+  "side": "short",
+  "entry": 1681.3,
+  "opened_ts": 1796198400,
+  "closed_ts": 1796631346.849567,
+  "r": 3.01,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 1480.0,
+  "opened_ts": 1796616000,
+  "closed_ts": 1796659144.432415,
+  "r": -0.53,
+  "reason": "stop"
+ },
+ {
+  "coin": "GOLD-D",
+  "side": "long",
+  "entry": 3812.1,
+  "opened_ts": 1796587200,
+  "closed_ts": 1796665885.756022,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "SPX-TOM",
+  "side": "long",
+  "entry": 7344.72998046875,
+  "opened_ts": 1796049000,
+  "closed_ts": 1796746856.682492,
+  "r": -0.42,
+  "reason": "\u0442\u0430\u0439\u043c-\u0441\u0442\u043e\u043f 5\u0434"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1411.5,
+  "opened_ts": 1796742000,
+  "closed_ts": 1796829406.91128,
+  "r": -0.9,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "short",
+  "entry": 50611.0,
+  "opened_ts": 1796356800,
+  "closed_ts": 1796832780.33043,
+  "r": 0.24,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-MOM",
+  "side": "short",
+  "entry": 60998.0,
+  "opened_ts": 1796126400,
+  "closed_ts": 1796832780.332118,
+  "r": 5.13,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "BTC-DONCH",
+  "side": "short",
+  "entry": 50611.0,
+  "opened_ts": 1796356800,
+  "closed_ts": 1796832780.333678,
+  "r": 0.2,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "long",
+  "entry": 1522.0,
+  "opened_ts": 1796824800,
+  "closed_ts": 1796881958.704943,
+  "r": -0.92,
+  "reason": "stop"
+ },
+ {
+  "coin": "GOLD-D10",
+  "side": "long",
+  "entry": 3783.2,
+  "opened_ts": 1796342400,
+  "closed_ts": 1797052718.938094,
+  "r": -0.55,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ },
+ {
+  "coin": "ETH",
+  "side": "short",
+  "entry": 1413.7,
+  "opened_ts": 1796997600,
+  "closed_ts": 1797052721.074319,
+  "r": -1.0,
+  "reason": "stop"
+ },
+ {
+  "coin": "BTC-BOS",
+  "side": "short",
+  "entry": 42825.0,
+  "opened_ts": 1797422400,
+  "closed_ts": 1797483338.063407,
+  "r": -1.0,
+  "reason": "\u0442\u0440\u0435\u0439\u043b\u0438\u043d\u0433-\u0441\u0442\u043e\u043f"
+ }
+]

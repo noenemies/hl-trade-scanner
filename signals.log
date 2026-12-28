@@ -5328,3 +5328,14 @@ GOLD-D нет тренда (ADX 7<25), вне рынка, цена 3625.6
 LOTTO   тихо: горячих 18 (проверено 8), пробоев 30д нет
 OFF     новых входов нет: BTC-DONCH, BTCd-DONCH, BTCd-MOM, BTCd-VOL, ETH-DONCH, ETH-VOL, GOLD-D20, GOLD-D55, SPX-DIP5, SPX-RSI5 (аудит 2026-12-14; открытые позиции ведутся до закрытия)
 
+=== Сканер сетапов | 2026-12-27 19:28 (локальное) ===
+ETH-4H  ОШИБКА: HTTP Error 429: Too Many Requests
+BTCd-VOL в шорте +5.4R, стоп 54,872
+BTCd-MOM в шорте +4.8R, стоп 54,872
+BTCd-DONCH в шорте +5.4R, стоп 52,910
+BTC-4H  ОШИБКА: HTTP Error 429: Too Many Requests
+GOLD-D1 ОШИБКА: HTTP Error 429: Too Many Requests
+GOLD-D нет тренда (ADX 7<25), вне рынка, цена 3625.6
+LOTTO   тихо: горячих 18 (проверено 1), пробоев 30д нет
+OFF     новых входов нет: BTC-DONCH, BTCd-DONCH, BTCd-MOM, BTCd-VOL, ETH-DONCH, ETH-VOL, GOLD-D20, GOLD-D55, SPX-DIP5, SPX-RSI5 (аудит 2026-12-14; открытые позиции ведутся до закрытия)
+
